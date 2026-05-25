@@ -15,7 +15,7 @@ gem "solid_queue"
 
 gem "grpc", "~> 1.60"
 gem "grpc-tools", "~> 1.60"
-gem "google-protobuf", "~> 3.25.5"
+gem "google-protobuf", "~> 4.35.0"
 
 gem "bootsnap", require: false
 
